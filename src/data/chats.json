@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ch1",
+    "itemId": "i19",
+    "claimId": "cl2",
+    "participantIds": [
+      "u4",
+      "u1"
+    ],
+    "status": "locked",
+    "createdAt": "2026-11-18T17:30:00.000Z"
+  },
+  {
+    "id": "ch2",
+    "itemId": "i20",
+    "claimId": "cl3",
+    "participantIds": [
+      "u6",
+      "u2"
+    ],
+    "status": "open",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  }
+]

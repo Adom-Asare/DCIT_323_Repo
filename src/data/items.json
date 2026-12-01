@@ -1,0 +1,345 @@
+[
+  {
+    "id": "i1",
+    "type": "found",
+    "title": "Black iPhone 13",
+    "description": "Found on a desk after the 10am lecture. Cracked screen protector.",
+    "categoryId": "c1",
+    "locationId": "l2",
+    "dateLostOrFound": "2026-11-24T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u2",
+    "locationDetail": "Room 207",
+    "handedInTo": "Kept by finder",
+    "verificationQuestion": "What is the lock screen wallpaper?",
+    "createdAt": "2026-11-24T14:00:00.000Z",
+    "expiresAt": "2026-12-24T14:00:00.000Z"
+  },
+  {
+    "id": "i2",
+    "type": "lost",
+    "title": "Blue JanSport backpack",
+    "description": "Lost my backpack with my DCIT notes inside. Has a small keychain.",
+    "categoryId": "c6",
+    "locationId": "l1",
+    "dateLostOrFound": "2026-11-25T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg",
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u1",
+    "locationDetail": "2nd floor, near the printers",
+    "createdAt": "2026-11-25T14:00:00.000Z",
+    "expiresAt": "2026-12-25T14:00:00.000Z"
+  },
+  {
+    "id": "i3",
+    "type": "found",
+    "title": "Student ID card",
+    "description": "Found near the entrance. Name and photo blurred here for privacy.",
+    "categoryId": "c3",
+    "locationId": "l17",
+    "dateLostOrFound": "2026-11-26T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u3",
+    "handedInTo": "Main Gate security post",
+    "verificationQuestion": "What is the name and student ID number on the card?",
+    "createdAt": "2026-11-26T14:00:00.000Z",
+    "expiresAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "i4",
+    "type": "lost",
+    "title": "HP laptop charger",
+    "description": "Black HP charger, 65W. Left it plugged in after a group meeting.",
+    "categoryId": "c2",
+    "locationId": "l13",
+    "dateLostOrFound": "2026-11-26T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u4",
+    "locationDetail": "Lab 2",
+    "createdAt": "2026-11-26T14:00:00.000Z",
+    "expiresAt": "2026-12-26T14:00:00.000Z"
+  },
+  {
+    "id": "i5",
+    "type": "found",
+    "title": "Set of 3 keys on a red lanyard",
+    "description": "One key has a tag with a room number.",
+    "categoryId": "c5",
+    "locationId": "l5",
+    "dateLostOrFound": "2026-11-27T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u6",
+    "locationDetail": "Near the porters' lodge",
+    "handedInTo": "Commonwealth Hall porters' lodge",
+    "verificationQuestion": "What is written on the key tag?",
+    "createdAt": "2026-11-27T14:00:00.000Z",
+    "expiresAt": "2026-12-27T14:00:00.000Z"
+  },
+  {
+    "id": "i6",
+    "type": "lost",
+    "title": "Silver Casio watch",
+    "description": "Sentimental value, gift from my dad. Lost it around the courts.",
+    "categoryId": "c9",
+    "locationId": "l14",
+    "dateLostOrFound": "2026-11-27T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg",
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u2",
+    "createdAt": "2026-11-27T14:00:00.000Z",
+    "expiresAt": "2026-12-27T14:00:00.000Z"
+  },
+  {
+    "id": "i7",
+    "type": "found",
+    "title": "Brown leather wallet",
+    "description": "Has some cash and cards inside. I have not opened it beyond checking for an ID.",
+    "categoryId": "c4",
+    "locationId": "l10",
+    "dateLostOrFound": "2026-11-28T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u1",
+    "handedInTo": "Kept by finder",
+    "verificationQuestion": "Name two cards that are inside the wallet.",
+    "createdAt": "2026-11-28T14:00:00.000Z",
+    "expiresAt": "2026-12-28T14:00:00.000Z"
+  },
+  {
+    "id": "i8",
+    "type": "lost",
+    "title": "Hydro Flask water bottle (green)",
+    "description": "Green bottle with stickers on it.",
+    "categoryId": "c10",
+    "locationId": "l11",
+    "dateLostOrFound": "2026-11-28T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u3",
+    "createdAt": "2026-11-28T14:00:00.000Z",
+    "expiresAt": "2026-12-28T14:00:00.000Z"
+  },
+  {
+    "id": "i9",
+    "type": "found",
+    "title": "Calculus textbook",
+    "description": "Thomas' Calculus, has notes in pencil.",
+    "categoryId": "c7",
+    "locationId": "l3",
+    "dateLostOrFound": "2026-11-28T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u4",
+    "locationDetail": "Lecture hall N1",
+    "verificationQuestion": "What name is written on the inside cover?",
+    "createdAt": "2026-11-28T14:00:00.000Z",
+    "expiresAt": "2026-12-28T14:00:00.000Z"
+  },
+  {
+    "id": "i10",
+    "type": "lost",
+    "title": "AirPods Pro case",
+    "description": "White case only, the earbuds were in my ears.",
+    "categoryId": "c2",
+    "locationId": "l16",
+    "dateLostOrFound": "2026-11-29T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u6",
+    "createdAt": "2026-11-29T14:00:00.000Z",
+    "expiresAt": "2026-12-29T14:00:00.000Z"
+  },
+  {
+    "id": "i11",
+    "type": "found",
+    "title": "Black hoodie",
+    "description": "Size L, plain black, left on a chair.",
+    "categoryId": "c8",
+    "locationId": "l4",
+    "dateLostOrFound": "2026-11-29T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u2",
+    "verificationQuestion": "Is there anything in the pockets? Describe it.",
+    "createdAt": "2026-11-29T14:00:00.000Z",
+    "expiresAt": "2026-12-29T14:00:00.000Z"
+  },
+  {
+    "id": "i12",
+    "type": "lost",
+    "title": "Bank card (GCB)",
+    "description": "Lost my GCB debit card. Already blocked it but need it back.",
+    "categoryId": "c4",
+    "locationId": "l12",
+    "dateLostOrFound": "2026-11-29T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u1",
+    "createdAt": "2026-11-29T14:00:00.000Z",
+    "expiresAt": "2026-12-29T14:00:00.000Z"
+  },
+  {
+    "id": "i13",
+    "type": "found",
+    "title": "Samsung Galaxy A54",
+    "description": "Purple case. Phone is locked.",
+    "categoryId": "c1",
+    "locationId": "l9",
+    "dateLostOrFound": "2026-11-30T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u3",
+    "handedInTo": "Mensah Sarbah Hall porters' lodge",
+    "verificationQuestion": "What is the colour and design of the case's back?",
+    "createdAt": "2026-11-30T14:00:00.000Z",
+    "expiresAt": "2026-12-30T14:00:00.000Z"
+  },
+  {
+    "id": "i14",
+    "type": "lost",
+    "title": "Car keys (Toyota)",
+    "description": "Toyota key with a small Ghana flag keyholder.",
+    "categoryId": "c5",
+    "locationId": "l15",
+    "dateLostOrFound": "2026-11-30T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u4",
+    "createdAt": "2026-11-30T14:00:00.000Z",
+    "expiresAt": "2026-12-30T14:00:00.000Z"
+  },
+  {
+    "id": "i15",
+    "type": "found",
+    "title": "Scientific calculator",
+    "description": "Casio fx-991ES. Name scratched on the back.",
+    "categoryId": "c11",
+    "locationId": "l2",
+    "dateLostOrFound": "2026-11-30T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u6",
+    "verificationQuestion": "What name is scratched on the back?",
+    "createdAt": "2026-11-30T14:00:00.000Z",
+    "expiresAt": "2026-12-30T14:00:00.000Z"
+  },
+  {
+    "id": "i16",
+    "type": "lost",
+    "title": "Lecture notes folder",
+    "description": "Yellow folder with DCIT 323 notes.",
+    "categoryId": "c7",
+    "locationId": "l1",
+    "dateLostOrFound": "2026-11-30T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u2",
+    "createdAt": "2026-11-30T14:00:00.000Z",
+    "expiresAt": "2026-12-30T14:00:00.000Z"
+  },
+  {
+    "id": "i17",
+    "type": "found",
+    "title": "Spectacles in a case",
+    "description": "Black frames in a brown case.",
+    "categoryId": "c9",
+    "locationId": "l11",
+    "dateLostOrFound": "2026-12-01T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u1",
+    "handedInTo": "Central Cafeteria counter",
+    "verificationQuestion": "What brand is printed on the case?",
+    "createdAt": "2026-12-01T14:00:00.000Z",
+    "expiresAt": "2026-12-31T14:00:00.000Z"
+  },
+  {
+    "id": "i18",
+    "type": "lost",
+    "title": "Black umbrella",
+    "description": "Plain black foldable umbrella.",
+    "categoryId": "c11",
+    "locationId": "l8",
+    "dateLostOrFound": "2026-12-01T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "open",
+    "posterId": "u3",
+    "createdAt": "2026-12-01T14:00:00.000Z",
+    "expiresAt": "2026-12-31T14:00:00.000Z"
+  },
+  {
+    "id": "i19",
+    "type": "found",
+    "title": "Grey laptop sleeve",
+    "description": "13-inch sleeve with a zip pocket.",
+    "categoryId": "c6",
+    "locationId": "l1",
+    "dateLostOrFound": "2026-11-18T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "returned",
+    "posterId": "u4",
+    "verificationQuestion": "What is in the zip pocket?",
+    "createdAt": "2026-11-18T14:00:00.000Z",
+    "expiresAt": "2026-12-18T14:00:00.000Z"
+  },
+  {
+    "id": "i20",
+    "type": "lost",
+    "title": "Gold earring",
+    "description": "Single gold hoop earring.",
+    "categoryId": "c9",
+    "locationId": "l6",
+    "dateLostOrFound": "2026-11-20T00:00:00.000Z",
+    "photos": [
+      "/mock/item-placeholder.svg"
+    ],
+    "status": "claim_accepted",
+    "posterId": "u6",
+    "createdAt": "2026-11-20T14:00:00.000Z",
+    "expiresAt": "2026-12-20T14:00:00.000Z"
+  }
+]

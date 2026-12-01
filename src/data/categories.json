@@ -1,0 +1,68 @@
+[
+  {
+    "id": "c1",
+    "name": "Phones",
+    "icon": "📱",
+    "isSensitive": false
+  },
+  {
+    "id": "c2",
+    "name": "Laptops & Electronics",
+    "icon": "💻",
+    "isSensitive": false
+  },
+  {
+    "id": "c3",
+    "name": "ID & Student Cards",
+    "icon": "🪪",
+    "isSensitive": true
+  },
+  {
+    "id": "c4",
+    "name": "Bank Cards & Wallets",
+    "icon": "💳",
+    "isSensitive": true
+  },
+  {
+    "id": "c5",
+    "name": "Keys",
+    "icon": "🔑",
+    "isSensitive": false
+  },
+  {
+    "id": "c6",
+    "name": "Bags",
+    "icon": "🎒",
+    "isSensitive": false
+  },
+  {
+    "id": "c7",
+    "name": "Books & Notes",
+    "icon": "📚",
+    "isSensitive": false
+  },
+  {
+    "id": "c8",
+    "name": "Clothing",
+    "icon": "👕",
+    "isSensitive": false
+  },
+  {
+    "id": "c9",
+    "name": "Accessories & Jewellery",
+    "icon": "⌚",
+    "isSensitive": false
+  },
+  {
+    "id": "c10",
+    "name": "Bottles & Flasks",
+    "icon": "🧴",
+    "isSensitive": false
+  },
+  {
+    "id": "c11",
+    "name": "Other",
+    "icon": "📦",
+    "isSensitive": false
+  }
+]

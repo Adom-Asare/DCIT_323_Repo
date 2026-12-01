@@ -1,0 +1,74 @@
+[
+  {
+    "id": "l1",
+    "name": "Balme Library"
+  },
+  {
+    "id": "l2",
+    "name": "Jones Quartey Building (JQB)"
+  },
+  {
+    "id": "l3",
+    "name": "N Block"
+  },
+  {
+    "id": "l4",
+    "name": "Great Hall"
+  },
+  {
+    "id": "l5",
+    "name": "Commonwealth Hall"
+  },
+  {
+    "id": "l6",
+    "name": "Legon Hall"
+  },
+  {
+    "id": "l7",
+    "name": "Akuafo Hall"
+  },
+  {
+    "id": "l8",
+    "name": "Volta Hall"
+  },
+  {
+    "id": "l9",
+    "name": "Mensah Sarbah Hall"
+  },
+  {
+    "id": "l10",
+    "name": "Night Market"
+  },
+  {
+    "id": "l11",
+    "name": "Central Cafeteria"
+  },
+  {
+    "id": "l12",
+    "name": "UG Business School"
+  },
+  {
+    "id": "l13",
+    "name": "Computer Science Department"
+  },
+  {
+    "id": "l14",
+    "name": "Sports Stadium"
+  },
+  {
+    "id": "l15",
+    "name": "Pent Hostel"
+  },
+  {
+    "id": "l16",
+    "name": "Bush Canteen"
+  },
+  {
+    "id": "l17",
+    "name": "Main Gate"
+  },
+  {
+    "id": "l18",
+    "name": "Other"
+  }
+]

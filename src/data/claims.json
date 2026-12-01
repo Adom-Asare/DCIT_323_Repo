@@ -1,0 +1,40 @@
+[
+  {
+    "id": "cl1",
+    "itemId": "i1",
+    "claimantId": "u4",
+    "message": "I think this is my phone, I sat in that room.",
+    "verificationAnswer": "A photo of a sunset at Labadi beach",
+    "status": "pending",
+    "createdAt": "2026-11-25T09:15:00.000Z"
+  },
+  {
+    "id": "cl2",
+    "itemId": "i19",
+    "claimantId": "u1",
+    "message": "That's my sleeve!",
+    "verificationAnswer": "A USB-C cable and a pen",
+    "status": "accepted",
+    "createdAt": "2026-11-18T16:00:00.000Z",
+    "respondedAt": "2026-11-18T17:30:00.000Z"
+  },
+  {
+    "id": "cl3",
+    "itemId": "i20",
+    "claimantId": "u2",
+    "message": "I found a gold hoop near Legon Hall.",
+    "status": "accepted",
+    "createdAt": "2026-11-21T10:00:00.000Z",
+    "respondedAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "cl4",
+    "itemId": "i7",
+    "claimantId": "u5",
+    "message": "That's my wallet.",
+    "verificationAnswer": "Some cards",
+    "status": "rejected",
+    "createdAt": "2026-11-28T19:00:00.000Z",
+    "respondedAt": "2026-11-28T20:00:00.000Z"
+  }
+]
