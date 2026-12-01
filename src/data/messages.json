@@ -1,0 +1,56 @@
+[
+  {
+    "id": "m1",
+    "chatId": "ch1",
+    "senderId": "u4",
+    "body": "Hi Ama, I can meet you at Balme tomorrow at 10am.",
+    "createdAt": "2026-11-18T17:35:00.000Z",
+    "readBy": [
+      "u4",
+      "u1"
+    ]
+  },
+  {
+    "id": "m2",
+    "chatId": "ch1",
+    "senderId": "u1",
+    "body": "Perfect, see you at the main entrance.",
+    "createdAt": "2026-11-18T17:40:00.000Z",
+    "readBy": [
+      "u1",
+      "u4"
+    ]
+  },
+  {
+    "id": "m3",
+    "chatId": "ch1",
+    "senderId": "u1",
+    "body": "Got it, thank you so much!",
+    "createdAt": "2026-11-19T10:20:00.000Z",
+    "readBy": [
+      "u1",
+      "u4"
+    ]
+  },
+  {
+    "id": "m4",
+    "chatId": "ch2",
+    "senderId": "u2",
+    "body": "Hello, when can I bring the earring?",
+    "createdAt": "2026-11-21T12:05:00.000Z",
+    "readBy": [
+      "u2",
+      "u6"
+    ]
+  },
+  {
+    "id": "m5",
+    "chatId": "ch2",
+    "senderId": "u6",
+    "body": "Can we meet at the Night Market around 6pm?",
+    "createdAt": "2026-11-21T12:20:00.000Z",
+    "readBy": [
+      "u6"
+    ]
+  }
+]

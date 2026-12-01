@@ -1,0 +1,58 @@
+[
+  {
+    "id": "u1",
+    "name": "Ama Owusu",
+    "email": "ama.owusu@example.com",
+    "role": "user",
+    "status": "active",
+    "createdAt": "2026-09-02T09:00:00.000Z"
+  },
+  {
+    "id": "u2",
+    "name": "Kwame Mensah",
+    "email": "kwame.mensah@example.com",
+    "role": "user",
+    "status": "active",
+    "createdAt": "2026-09-05T12:30:00.000Z"
+  },
+  {
+    "id": "u3",
+    "name": "Efua Boateng",
+    "email": "efua.boateng@example.com",
+    "role": "user",
+    "status": "active",
+    "createdAt": "2026-09-10T15:10:00.000Z"
+  },
+  {
+    "id": "u4",
+    "name": "Kofi Asante",
+    "email": "kofi.asante@example.com",
+    "role": "user",
+    "status": "active",
+    "createdAt": "2026-09-14T08:45:00.000Z"
+  },
+  {
+    "id": "u5",
+    "name": "Abena Darko",
+    "email": "abena.darko@example.com",
+    "role": "user",
+    "status": "suspended",
+    "createdAt": "2026-10-01T18:20:00.000Z"
+  },
+  {
+    "id": "u6",
+    "name": "Yaw Ofori",
+    "email": "yaw.ofori@example.com",
+    "role": "user",
+    "status": "active",
+    "createdAt": "2026-10-11T11:05:00.000Z"
+  },
+  {
+    "id": "admin1",
+    "name": "Homing Admin",
+    "email": "admin@homing.example.com",
+    "role": "admin",
+    "status": "active",
+    "createdAt": "2026-09-01T08:00:00.000Z"
+  }
+]

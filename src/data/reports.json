@@ -1,0 +1,23 @@
+[
+  {
+    "id": "r1",
+    "reporterId": "u1",
+    "targetType": "user",
+    "targetId": "u5",
+    "reason": "fake_claim",
+    "details": "Tried to claim my wallet with a vague answer.",
+    "status": "actioned",
+    "createdAt": "2026-11-28T20:05:00.000Z",
+    "resolvedBy": "admin1"
+  },
+  {
+    "id": "r2",
+    "reporterId": "u3",
+    "targetType": "item",
+    "targetId": "i18",
+    "reason": "spam",
+    "details": "Looks like a duplicate post.",
+    "status": "open",
+    "createdAt": "2026-12-01T09:00:00.000Z"
+  }
+]
