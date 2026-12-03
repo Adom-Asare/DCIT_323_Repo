@@ -1,9 +1,145 @@
 @import "tailwindcss";
 
 /*
-  Brand tokens go here once the style guide from Claude Design is ready.
-  Example:
-  @theme {
-    --color-brand: #......;
-  }
+  Homing design tokens: the "Steel" look.
+  Source of truth: the Homing Design System on Claude Design.
+  Every text colour pair here is tested to WCAG AA (see the research report, Section 7).
+
+  How to use them in JSX:
+    bg-primary text-white        -> a main button
+    text-muted                   -> meta lines (time, place)
+    bg-lost-tint text-lost-ink   -> a "Lost" badge
+    bg-found text-white          -> a solid "Found" badge
+    font-display                 -> headings (Lexend)
+    rounded-card shadow-card     -> a white card
+    glass                        -> the floating nav / sticky action bar
 */
+
+@theme {
+  /* Neutrals */
+  --color-bg: #f3f5f8;
+  --color-bg-tint: #e6ecf3;
+  --color-surface: #ffffff;
+  --color-sunk: #e3e9f0;
+  --color-line: #dde4ec;
+  --color-border-strong: #7d8da3;
+  --color-ink: #14233a;
+  --color-muted: #4a5a70;
+
+  /* Steel = anything you can tap */
+  --color-primary: #2f5a8a;
+  --color-primary-hover: #22466e;
+  --color-primary-tint: #e1e9f3;
+
+  /* Home header gradient + text on it */
+  --color-header-top: #415e80;
+  --color-header-mid: #3a5677;
+  --color-header-bottom: #1e2f45;
+  --color-on-header: #dce6f1;
+
+  /* Item type: only ever for Lost / Found, always with an icon and the word */
+  --color-lost: #c2412d;
+  --color-lost-tint: #fbe3dd;
+  --color-lost-ink: #8a2e1e;
+  --color-found: #0f7468;
+  --color-found-tint: #d6eee9;
+  --color-found-ink: #0b5148;
+
+  /* Errors: always with an icon and a written message */
+  --color-error: #b3261e;
+  --color-error-tint: #fce8e6;
+
+  /* Logo arrow only. Never text or UI. */
+  --color-coral: #f2a68c;
+
+  /* Type */
+  --font-display: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+
+  /* Shape */
+  --radius-field: 12px;
+  --radius-card: 22px;
+  --radius-sheet: 32px;
+
+  /* Depth */
+  --shadow-card: 0 6px 20px rgb(20 35 58 / 0.07);
+  --shadow-button: 0 6px 18px rgb(20 35 58 / 0.28);
+  --shadow-panel: -12px 0 32px rgb(20 35 58 / 0.12);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Steel header on Home: class="bg-header" */
+@utility bg-header {
+  background: linear-gradient(
+    180deg,
+    var(--color-header-top),
+    var(--color-header-mid) 45%,
+    var(--color-header-bottom)
+  );
+}
+
+/* Clear glass for the floating nav and sticky action bar */
+@utility glass {
+  background-color: rgb(255 255 255 / 0.45);
+  border: 1px solid rgb(255 255 255 / 0.8);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+}
+
+/* Glass sitting on the steel header (search, Lost/Found tiles, bell) */
+@utility glass-header {
+  background-color: rgb(255 255 255 / 0.14);
+  border: 1px solid rgb(255 255 255 / 0.25);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+}
+
+/* Solid fallback when blur is unsupported or the user wants less transparency */
+/* (glass-header gets a darker fallback so white text on it stays above 5:1) */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass {
+    background-color: #e8edf3;
+  }
+  .glass-header {
+    background-color: #46617f;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass,
+  .glass-header {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .glass {
+    background-color: #e8edf3;
+  }
+  .glass-header {
+    background-color: #46617f;
+  }
+}
